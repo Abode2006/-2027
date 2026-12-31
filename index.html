@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معايدة 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="night-sky" aria-hidden="true">
+    <span class="star s1"></span>
+    <span class="star s2"></span>
+    <span class="star s3"></span>
+    <span class="star s4"></span>
+    <span class="star s5"></span>
+    <span class="star s6"></span>
+  </div>
+  <canvas class="fireworks" id="fireworks" aria-hidden="true"></canvas>
+  <div class="holiday-decor" aria-hidden="true">
+    <span class="holiday-santa">🎅</span>
+    <span class="holiday-tree tree-left">🎄</span>
+    <span class="holiday-tree tree-right">🎄</span>
+  </div>
+  <div class="year-transition" aria-hidden="true">
+    <span class="year-prefix">202</span>
+    <span class="year-changing-digit">
+      <span class="year-six">6</span>
+      <span class="year-seven">7</span>
+    </span>
+  </div>
+  <span class="year-plane" aria-hidden="true">✈</span>
+
+  <main class="app-shell">
+    <section class="login-card" id="loginScreen" aria-label="تسجيل الدخول">
+      <div class="brand-mark" aria-hidden="true">
+        <span>2027</span>
+      </div>
+      <p class="eyebrow">معايدة خاصة لكل صديق</p>
+      <h1>دخول ليلة رأس السنة</h1>
+      <p class="login-subtitle">نودّع 2026 ونستقبل 2027 — اكتب اسمك لتفتح معايدتك</p>
+
+      <form id="loginForm" autocomplete="off">
+        <label for="username">اسم المستخدم</label>
+        <div class="input-wrap">
+          <span class="input-icon" aria-hidden="true">◎</span>
+          <input id="username" name="username" type="text" placeholder="اسم المستخدم" required>
+        </div>
+
+        <label for="password">الباسورد</label>
+        <div class="input-wrap">
+          <span class="input-icon" aria-hidden="true">◇</span>
+          <input id="password" name="password" type="password" inputmode="numeric" placeholder="••••" required>
+          <button class="eye-button" id="togglePassword" type="button" aria-label="إظهار الباسورد">◉</button>
+        </div>
+
+        <p class="error" id="loginError" role="alert"></p>
+        <button class="primary-button" type="submit">
+          افتح المعايدة
+          <span aria-hidden="true">←</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="greeting-card hidden" id="greetingScreen" aria-live="polite">
+      <nav class="topbar">
+        <button class="back-button" id="backButton" type="button" aria-label="العودة">↗ خروج</button>
+        <span class="mini-logo">2027</span>
+      </nav>
+
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+      <div class="greeting-content">
+        <p class="greeting-kicker" id="greetingKicker">معايدة خاصة من القلب</p>
+        <h2 id="greetingName">محمد</h2>
+        <div class="message-card">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p id="greetingMessage"></p>
+        </div>
+
+        <div class="countdown-wrap">
+          <p class="countdown-title">العدّاد المتبقي لدخول عام <span>2027</span></p>
+          <div class="countdown" aria-label="الوقت المتبقي حتى عام 2027">
+            <div class="time-box"><strong id="days">00</strong><span>يوم</span></div>
+            <b>:</b>
+            <div class="time-box"><strong id="hours">00</strong><span>ساعة</span></div>
+            <b>:</b>
+            <div class="time-box"><strong id="minutes">00</strong><span>دقيقة</span></div>
+            <b>:</b>
+            <div class="time-box"><strong id="seconds">00</strong><span>ثانية</span></div>
+          </div>
+          <p class="midnight-message hidden" id="midnightMessage">لمّا تدگ الساعة 12، أحضنك حيل بلا خجل… وأول دقيقة بهالسنة نكضيها بالحب والغلا. هلا بـ 2027! 🎆</p>
+        </div>
+
+        <a
+          class="music-button"
+          href="https://www.youtube.com/watch?v=qbjdRv46rp8"
+          target="_blank"
+          rel="noopener noreferrer">
+          <span class="music-icon" aria-hidden="true">♪</span>
+          <span>أغنية «ساعة 12» - ياسر عبد الوهاب</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
